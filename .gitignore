@@ -1,0 +1,63 @@
+# ============================================================
+# .gitignore — biLSTM_DRIVER
+# Chỉ giữ lại đúng cấu trúc GitHub đề xuất
+# ============================================================
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+.env
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# --- Raw video data (quá lớn, dùng Google Drive) ---
+0_Normal/
+1_Talking/
+2_Drowsy/
+3_Warning/
+
+# --- Extracted feature files (quá lớn, dùng Google Drive) ---
+Data_Features/
+
+# --- Model files (dùng Google Drive / Git LFS nếu cần) ---
+model_fold5.h5
+drowsiness_binary.h5
+drowsiness_binary_best.keras
+temp_model.weights.h5
+
+# --- Notebook train cũ / tách fold ---
+Train_Kaggle_Binary_Folds_1_2_3.ipynb
+Train_Kaggle_Binary_Folds_4_5.ipynb
+Train_Kaggle_Folds_1_2_3.ipynb
+Train_Kaggle_Folds_4_5.ipynb
+Driver_Drowsiness_Training.ipynb
+
+# --- Demo 4 class (project chỉ dùng binary) ---
+app_drowsiness_demo.py
+
+# --- Script debug / test cá nhân ---
+check_deps.py
+check_imports.py
+debug_mp.py
+debug_mp_env.py
+debug_mp_import.py
+debug_output.txt
+test_mp.py
+test_mp_import.py
+test_single_flip.py
+verify_model.py
+
+# --- Jupyter notebook checkpoints ---
+.ipynb_checkpoints/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db

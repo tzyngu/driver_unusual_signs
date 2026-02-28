@@ -1,0 +1,13 @@
+@echo off
+echo Setting up Drowsiness Detection Demo...
+if not exist ".venv" (
+    echo Creating virtual environment...
+    python -m venv .venv
+)
+call .venv\Scripts\activate.bat
+echo Upgrading pip...
+python -m pip install --upgrade pip
+echo Installing dependencies...
+python -m pip install streamlit "mediapipe==0.10.9" opencv-python typing_extensions matplotlib "numpy<2" "tensorflow==2.13.0" "protobuf==3.20.3" pyttsx3
+echo.
+echo Setup complete. You can now run the demo using run_demo.bat
